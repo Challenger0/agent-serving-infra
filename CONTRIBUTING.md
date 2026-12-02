@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](CONTRIBUTING.zh-CN.md)
+
 # Contributing to agent-serving-infra
 
 Thank you for your interest in contributing! This project is in the architecture/RFC phase, and design feedback is just as valuable as code.

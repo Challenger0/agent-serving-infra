@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](README.zh-CN.md)
+
 # tests
 
 **Status:** Placeholder — no code to test yet (Phase 1: documentation & RFCs).

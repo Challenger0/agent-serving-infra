@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](README.zh-CN.md)
+
 # memory-bus — Unified Memory Plane
 
 **Status:** Placeholder (Phase 1, charter will follow in RFC-004).

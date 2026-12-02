@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](glossary.zh-CN.md)
+
 # Glossary
 
 Shared vocabulary for `agent-serving-infra`. Terms marked *(RFC-001)* are load-bearing in the founding architecture document.

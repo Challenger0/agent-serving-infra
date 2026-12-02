@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](README.zh-CN.md)
+
 # runtime-abstraction — Model-Agnostic Runtime Layer
 
 **Status:** Placeholder (Phase 1, charter will follow in RFC-005).

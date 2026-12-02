@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](README.zh-CN.md)
+
 # scheduler — Session-Aware Scheduler
 
 **Status:** In Design (Phase 1) — charter only, no code yet.

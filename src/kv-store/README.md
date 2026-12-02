@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](README.zh-CN.md)
+
 # kv-store — Tiered KV Storage Engine
 
 **Status:** In Design (Phase 1) — charter only, no code yet.

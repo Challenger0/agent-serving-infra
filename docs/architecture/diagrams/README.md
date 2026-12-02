@@ -1,3 +1,5 @@
+> 🌐 **English** | [中文](README.zh-CN.md)
+
 # Architecture Diagrams
 
 Placeholder directory for rendered architecture diagrams (Mermaid exports, draw.io/Excalidraw sources, PNG/SVG outputs).
